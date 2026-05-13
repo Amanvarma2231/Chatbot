@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🔍 TailorTalk - AI-Powered Google Drive Search Assistant
 
 TailorTalk is an intelligent chatbot that helps you search your Google Drive using natural language. Just ask in plain English or Hinglish, and AI will find your files!
@@ -13,3 +14,6 @@ TailorTalk is an intelligent chatbot that helps you search your Google Drive usi
 - 🚀 **Fast Performance**: Built on FastAPI and LangChain
 
 ## 🏗️ Architecture
+=======
+# Chatbot
+>>>>>>> ad1cb392f5ef93c73f6d4a107819d632ff2c755c
